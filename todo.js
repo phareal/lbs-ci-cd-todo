@@ -51,4 +51,8 @@ class TodoList {
   }
 }
 
-module.exports = TodoList;
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = TodoList;
+} else {
+  window.TodoList = TodoList;
+}

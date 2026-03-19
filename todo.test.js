@@ -45,7 +45,7 @@ describe('TodoList', () => {
     expect(updatedTodo.completed).toBe(true);
   });
 
-  test('devrait lever une erreur lors de la complétion d\\'une tâche inexistante', () => {
+  test("devrait lever une erreur lors de la complétion d'une tâche inexistante", () => {
     // Arrange
     const invalidId = 999;
 
@@ -67,7 +67,7 @@ describe('TodoList', () => {
     expect(todoList.todos.length).toBe(0);
   });
 
-  test('devrait lever une erreur lors de la suppression d\\'une tâche inexistante', () => {
+  test("devrait lever une erreur lors de la suppression d'une tâche inexistante", () => {
     // Arrange
     const invalidId = 999;
 
@@ -101,7 +101,7 @@ describe('TodoList', () => {
     }).toThrow("Le titre ne peut pas être vide");
   });
 
-  test('devrait lever une erreur lors de la mise à jour d\\'une tâche inexistante', () => {
+  test("devrait lever une erreur lors de la mise à jour d'une tâche inexistante", () => {
     // Arrange
     const invalidId = 999;
     const newTitle = 'Nouveau titre';
