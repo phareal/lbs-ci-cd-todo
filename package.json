@@ -4,6 +4,7 @@
   "description": "TP CI Todo List",
   "main": "todo.js",
   "scripts": {
+    "start": "npx serve .",
     "test": "jest",
     "test:coverage": "jest --coverage"
   },

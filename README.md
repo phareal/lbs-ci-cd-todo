@@ -1,6 +1,6 @@
 # Todo List CI Project
 
-[![CI](https://github.com/votre_utilisateur/votre_repo/actions/workflows/ci.yml/badge.svg)](https://github.com/votre_utilisateur/votre_repo/actions)
+[![CI](https://github.com/phareal/lbs-ci-cd-todo/actions/workflows/ci.yml/badge.svg)](https://github.com/phareal/lbs-ci-cd-todo/actions)
 
 Ceci est un projet d'exemple "Todo List" pour démontrer la mise en place d'une d'automatisation d'Intégration Continue (CI) avec GitHub Actions.
 

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="todo-container">
+        <h1>To do list:</h1>
+        
+        <div class="input-container">
+            <input type="text" id="todo-input" placeholder="">
+            <button id="add-btn"><i class="fa-solid fa-plus"></i></button>
+        </div>
+
+        <ul class="todo-list" id="todo-list">
+            <!-- Items will be generated here by app.js -->
+        </ul>
+    </div>
+
+    <script src="todo.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
