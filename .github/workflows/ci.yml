@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js v18
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run tests with coverage
+        run: npm run test:coverage
+
+      - name: Check coverage threshold
+        run: |
+          # Extraire le pourcentage de couverture des lignes depuis coverage-summary.json
+          COVERAGE=$(node -p "require('./coverage/coverage-summary.json').total.lines.pct")
+          echo "Current coverage is ${COVERAGE}%"
+          
+          # Vérifier si la couverture est strictement inférieure à 80
+          if (( $(echo "$COVERAGE < 80" | bc -l) )); then
+            echo "::error::Coverage is less than 80% ($COVERAGE%). Failing the pipeline."
+            exit 1
+          else
+            echo "Coverage is sufficient ($COVERAGE%)."
+          fi
