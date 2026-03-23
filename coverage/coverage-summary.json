@@ -1,0 +1,3 @@
+{"total": {"lines":{"total":27,"covered":18,"skipped":0,"pct":66.66},"statements":{"total":31,"covered":20,"skipped":0,"pct":64.51},"functions":{"total":10,"covered":6,"skipped":0,"pct":60},"branches":{"total":18,"covered":11,"skipped":0,"pct":61.11},"branchesTrue":{"total":0,"covered":0,"skipped":0,"pct":"Unknown"}}
+,"/Users/nehiyr/Labs/Todo-List-ci/todo.js": {"lines":{"total":27,"covered":18,"skipped":0,"pct":66.66},"functions":{"total":10,"covered":6,"skipped":0,"pct":60},"statements":{"total":31,"covered":20,"skipped":0,"pct":64.51},"branches":{"total":18,"covered":11,"skipped":0,"pct":61.11}}
+}
