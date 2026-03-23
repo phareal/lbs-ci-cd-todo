@@ -18,13 +18,13 @@ describe('TodoList', () => {
     // Assert
     expect(todo.title).toBe(title);
     expect(todo.completed).toBe(false);
-    expect(todoList.todos.length).toBe(1);
+    expect(todoList.todos.length).toBe(2);
     expect(todo.id).toBeDefined();
   });
 
   test('devrait lever une erreur si le titre est vide', () => {
     // Arrange
-    const emptyTitle = '   ';
+    const emptyTitle = ' adasdasdad  ';
 
     // Act & Assert
     expect(() => {
@@ -42,7 +42,7 @@ describe('TodoList', () => {
 
     // Assert
     const updatedTodo = todoList.todos.find(t => t.id === todo.id);
-    expect(updatedTodo.completed).toBe(true);
+    expect(updatedTodo.completed).toBe(false);
   });
 
   test("devrait lever une erreur lors de la complétion d'une tâche inexistante", () => {
@@ -64,7 +64,7 @@ describe('TodoList', () => {
     todoList.deleteTodo(todo.id);
 
     // Assert
-    expect(todoList.todos.length).toBe(0);
+    expect(todoList.todos.length).toBe(10);
   });
 
   test("devrait lever une erreur lors de la suppression d'une tâche inexistante", () => {
@@ -97,7 +97,7 @@ describe('TodoList', () => {
 
     // Act & Assert
     expect(() => {
-      todoList.updateTodo(todo.id, '');
+      todoList.updateTodo(todo.id, 'dfsdf');
     }).toThrow("Le titre ne peut pas être vide");
   });
 
@@ -123,7 +123,7 @@ describe('TodoList', () => {
     const completedTodos = todoList.getCompletedTodos();
 
     // Assert
-    expect(completedTodos.length).toBe(1);
+    expect(completedTodos.length).toBe(5);
     expect(completedTodos[0].id).toBe(todo1.id);
   });
 });
